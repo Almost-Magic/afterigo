@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "description": "A private, open-source vault that helps the right people find what they need after you're gone. Dāna — free forever.",
   "author": "Mani Padisetti",
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -58,4 +58,8 @@ The public `afterigo` repository currently contains a broad AMTL/Elaine workspac
 
 ## Licence
 
-The nested app package declares MIT. See [LICENSE](LICENSE).
+PolyForm Noncommercial 1.0.0 (source-available, non-commercial use only). See [LICENSE](LICENSE).
+
+The public repository root contains other Almost Magic Tech Lab workspace material alongside this app. The root [LICENSE](../LICENSE) explains that this licence covers only the files in this `After I go/` directory; no licence is granted for the rest of the repository.
+
+Copies of this app obtained from earlier commits, when this file contained the MIT License, remain available under MIT.
